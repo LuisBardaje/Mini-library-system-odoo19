@@ -1,0 +1,26 @@
+{
+    "name": "Library",
+    "version": "1.0",
+    "depends": [
+        "base"
+    ],
+    "external_dependencies": {},
+    "author": "Odev Solutions",
+    "website": "https://www.odevsolutions.com",
+    "summary": """Library""",
+    "description": """
+        Library
+    """,
+    "category": "Extra Tools",
+    "data": [
+        
+        "security/ir.model.access.csv",
+        "views/library_menus.xml",
+        "views/library_book_views.xml",
+        
+    ],
+    "installable": True,
+    "application": False,
+    "license": "LGPL-3",
+    'images': ['static/description/odoo.png'],
+}
